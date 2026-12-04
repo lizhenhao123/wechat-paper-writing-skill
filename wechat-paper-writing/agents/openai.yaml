@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文公众号写作"
+  short_description: "根据论文原文撰写中文公众号解读，组织研究问题、方法、实验证据与结论"
+  default_prompt: "使用 $wechat-paper-writing 阅读我提供的论文，撰写一篇中文公众号解读文章，只输出文章内容。"
